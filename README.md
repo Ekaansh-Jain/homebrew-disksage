@@ -3,8 +3,12 @@
 [disksage](https://github.com/Ekaansh-Jain/disksage) is a developer disk cleaner for macOS that explains every folder it finds and never deletes your files without asking.
 
 ```bash
-brew install ekaansh-jain/disksage/disksage
+brew tap ekaansh-jain/disksage
+brew trust ekaansh-jain/disksage
+brew install disksage
 ```
+
+Homebrew asks you to trust a tap that isn't its own once, with `brew trust`.
 
 Upgrade with `brew upgrade disksage`.
 
