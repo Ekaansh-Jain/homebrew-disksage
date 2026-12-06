@@ -3,8 +3,8 @@ class Disksage < Formula
 
   desc "Developer disk cleaner for macOS that never deletes your files without asking"
   homepage "https://github.com/Ekaansh-Jain/disksage"
-  url "https://files.pythonhosted.org/packages/04/0e/d6541a24c80aa17ff16af33c7831d2e77938b9777509ddecd9c373bde422/disksage-0.4.0.tar.gz"
-  sha256 "36109f2a44df67c6def7dcf13435e9dbecaa106525c557c3bef9bd0c314f3d0d"
+  url "https://files.pythonhosted.org/packages/42/70/ae56a32bfb2aa33cde88b0feedf6e0add1f2e4f7225c02d258ae03efc19a/disksage-0.4.2.tar.gz"
+  sha256 "1704760a7ce8a1ba4e083446a98eaf1cbfeb24f316b3d7c9f311da7f60d5e4cc"
   license "MIT"
 
   depends_on :macos
@@ -66,6 +66,6 @@ class Disksage < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/disksage --version")
-    assert_match "free of", shell_output("#{bin}/disksage why")
+    assert_match "Your disk:", shell_output("#{bin}/disksage why")
   end
 end
