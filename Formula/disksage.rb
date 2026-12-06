@@ -3,8 +3,8 @@ class Disksage < Formula
 
   desc "Developer disk cleaner for macOS that never deletes your files without asking"
   homepage "https://github.com/Ekaansh-Jain/disksage"
-  url "https://files.pythonhosted.org/packages/42/70/ae56a32bfb2aa33cde88b0feedf6e0add1f2e4f7225c02d258ae03efc19a/disksage-0.4.2.tar.gz"
-  sha256 "1704760a7ce8a1ba4e083446a98eaf1cbfeb24f316b3d7c9f311da7f60d5e4cc"
+  url "https://files.pythonhosted.org/packages/c3/f7/a84fcc1e2ee1ccf47caf92ae46c2a3231e31e71ca290abc931d3d2801550/disksage-0.4.3.tar.gz"
+  sha256 "e6c55389e564289b7ec2cb7e827097d27032b90a6b05983f6e3daab5b1c75759"
   license "MIT"
 
   depends_on :macos
